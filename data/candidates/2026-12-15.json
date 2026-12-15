@@ -1,0 +1,29 @@
+{
+ "since": "2026-12-07",
+ "date": "2026-12-15",
+ "errors": [],
+ "candidates": [
+  {
+   "decision": "",
+   "score": 5,
+   "proposed_key": "Metrak2026",
+   "year": 2026,
+   "title": "Plant Species Diversity and Nutrient Availability in the High-Mountain Wetlands of the Eastern Pamir in the Context of Climate Change",
+   "authors": "Mętrak, Monika; Rojan, Elżbieta; Kycko, Marlena; Sulwiński, Marcin; Suska‐Malawska, Małgorzata",
+   "venue": "Advances in geographical and environmental sciences",
+   "doi": "10.1007/978-3-032-37985-6_6",
+   "openalex": "https://openalex.org/W7250346328",
+   "found_via": "cites Colombo2017",
+   "cites_in_corpus": "Colombo2017; Michelutti2019",
+   "open_access": "https://link.springer.com/content/pdf/10.1007/978-3-032-37985-6_6.pdf",
+   "main_theme": "",
+   "secondary_themes": "",
+   "region": "",
+   "country": "",
+   "site": "",
+   "origin": "",
+   "trigger": "",
+   "search_date": "2026-12-15"
+  }
+ ]
+}
